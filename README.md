@@ -3,7 +3,7 @@
 A movie search web application built with **Spring Boot** and **Elasticsearch**, demonstrating six distinct search strategies side-by-side: standard title search, classic BM25 keyword search, sparse semantic search with ELSER, dense semantic search with E5, a hybrid approach using Reciprocal Rank Fusion (RRF), and a two-stage ELSER retrieval reranked by a cross-encoder.
 
 ![Java](https://img.shields.io/badge/Java-25-blue)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1.0-green)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1.4-green)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-9.5-yellow)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
@@ -52,11 +52,11 @@ A movie search web application built with **Spring Boot** and **Elasticsearch**,
 | Layer | Technology |
 |-------|-----------|
 | Language | Java 25 |
-| Framework | Spring Boot 4.1.0 (Spring Framework 7.0.8) |
+| Framework | Spring Boot 4.1.4 (Spring Framework 7.0.12) |
 | Template engine | Thymeleaf 3.1 |
 | CSS | Hand-written stylesheet, self-hosted (no CDN, no Node toolchain) |
 | Search engine | Elasticsearch 9.5 |
-| ES Java client | `co.elastic.clients:elasticsearch-java:9.5.0` |
+| ES Java client | `co.elastic.clients:elasticsearch-java:9.6.0` |
 | Build | Maven (single module, wrapper included) |
 | Tests | JUnit 6, Mockito, AssertJ, Testcontainers, JaCoCo |
 
