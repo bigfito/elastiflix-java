@@ -4,7 +4,7 @@ A movie search web application built with **Spring Boot** and **Elasticsearch**,
 
 ![Java](https://img.shields.io/badge/Java-25-blue)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1.4-green)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-9.6-yellow)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-9.5-yellow)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 > **Elastiflix family**
