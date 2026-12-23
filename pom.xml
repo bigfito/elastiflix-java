@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.0</version>
+        <version>4.1.4</version>
         <relativePath/>
     </parent>
 
@@ -19,9 +19,13 @@
 
     <properties>
         <java.version>25</java.version>
-        <elasticsearch.version>9.5.0</elasticsearch.version>
+        <elasticsearch.version>9.6.0</elasticsearch.version>
         <!-- Not managed by the Spring Boot 4 BOM, so pinned here. -->
         <testcontainers.version>2.0.5</testcontainers.version>
+        <!-- Spring Boot 4.1.4 still manages Jackson 2.21.9 / 3.1.9; 2.21.10 and 3.1.10
+             close CVE-2026-142546, CVE-2026-142547 and CVE-2026-150521. -->
+        <jackson-2-bom.version>2.21.10</jackson-2-bom.version>
+        <jackson-bom.version>3.1.10</jackson-bom.version>
     </properties>
 
     <dependencyManagement>
@@ -159,7 +163,7 @@
             <plugin>
                 <groupId>org.jacoco</groupId>
                 <artifactId>jacoco-maven-plugin</artifactId>
-                <version>0.8.15</version>
+                <version>0.8.16</version>
                 <executions>
                     <execution>
                         <goals>
